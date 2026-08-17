@@ -9,8 +9,8 @@ output "rotation_id" {
 }
 
 output "run_time_rfc3339" {
-  description = "RFC3339 timestamp of the first apply. null when run_time_enabled = false."
-  value       = var.enabled && var.run_time_enabled ? time_static.run_time[0].rfc3339 : null
+  description = "RFC3339 timestamp of the first apply. null when track_first_apply = false."
+  value       = var.enabled && var.track_first_apply ? time_static.run_time[0].rfc3339 : null
 }
 
 output "tags" {

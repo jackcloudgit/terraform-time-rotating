@@ -9,7 +9,7 @@ variable "rotation_period_days" {
   }
 }
 
-variable "run_time_enabled" {
+variable "track_first_apply" {
   description = "If true, also emits a stable timestamp of when the module was first applied."
   type        = bool
   default     = true
