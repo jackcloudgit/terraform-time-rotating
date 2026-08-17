@@ -14,3 +14,9 @@ variable "record_run_time" {
   type        = bool
   default     = true
 }
+
+variable "rotation_id_prefix" {
+  description = "Optional prefix prepended to rotation_id, useful for namespacing across environments."
+  type        = string
+  default     = ""
+}

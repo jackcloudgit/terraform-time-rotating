@@ -5,7 +5,7 @@ output "rotation_rfc3339" {
 
 output "rotation_id" {
   description = "Stable ID (unix seconds as string) derived from the current rotation timestamp. Suitable for use in `triggers` blocks."
-  value       = tostring(time_rotating.this.unix)
+  value       = "${var.rotation_id_prefix}${time_rotating.this.unix}"
 }
 
 output "run_time_rfc3339" {
