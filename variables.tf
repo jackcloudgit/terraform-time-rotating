@@ -20,3 +20,9 @@ variable "rotation_id_prefix" {
   type        = string
   default     = ""
 }
+
+variable "enabled" {
+  description = "Set to false to disable creation of all resources in this module."
+  type        = bool
+  default     = true
+}
