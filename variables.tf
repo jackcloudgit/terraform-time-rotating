@@ -21,6 +21,12 @@ variable "rotation_id_prefix" {
   default     = ""
 }
 
+variable "rotation_id_suffix" {
+  description = "Optional suffix appended to rotation_id, useful for namespacing across environments."
+  type        = string
+  default     = ""
+}
+
 variable "enabled" {
   description = "Set to false to disable creation of all resources in this module."
   type        = bool
