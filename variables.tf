@@ -26,3 +26,9 @@ variable "enabled" {
   type        = bool
   default     = true
 }
+
+variable "tags" {
+  description = "Arbitrary map of metadata tags for callers to attach to this module's outputs for tracking/reporting purposes."
+  type        = map(string)
+  default     = {}
+}
