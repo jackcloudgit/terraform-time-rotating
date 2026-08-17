@@ -1,11 +1,11 @@
-variable "rotation_days" {
+variable "rotation_period_days" {
   description = "Number of days between rotations. Must be >= 1."
   type        = number
   default     = 30
 
   validation {
-    condition     = var.rotation_days >= 1
-    error_message = "rotation_days must be >= 1."
+    condition     = var.rotation_period_days >= 1
+    error_message = "rotation_period_days must be >= 1."
   }
 }
 
