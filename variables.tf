@@ -32,13 +32,13 @@ variable "enabled" {
   default     = true
 }
 
-variable "resource_tags" {
+variable "metadata_tags" {
   description = "Arbitrary map of metadata tags for callers to attach to this module's outputs for tracking/reporting purposes."
   type        = map(string)
   default     = {}
 
   validation {
-    condition     = length(var.resource_tags) <= 10
-    error_message = "resource_tags may contain at most 10 entries."
+    condition     = length(var.metadata_tags) <= 10
+    error_message = "metadata_tags may contain at most 10 entries."
   }
 }

@@ -14,6 +14,6 @@ output "run_time_rfc3339" {
 }
 
 output "tags" {
-  description = "Echoes the resource_tags map passed in by the caller."
-  value       = var.resource_tags
+  description = "Echoes the metadata_tags map passed in by the caller."
+  value       = var.metadata_tags
 }

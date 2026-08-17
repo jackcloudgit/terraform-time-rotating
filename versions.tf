@@ -4,7 +4,7 @@ terraform {
   required_providers {
     time = {
       source  = "hashicorp/time"
-      version = ">= 0.12.0, < 1.0.0"
+      version = ">= 0.13.0, < 1.0.0"
     }
   }
 }
