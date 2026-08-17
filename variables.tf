@@ -9,7 +9,7 @@ variable "rotation_days" {
   }
 }
 
-variable "record_run_time" {
+variable "run_time_enabled" {
   description = "If true, also emits a stable timestamp of when the module was first applied."
   type        = bool
   default     = true

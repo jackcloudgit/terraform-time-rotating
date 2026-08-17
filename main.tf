@@ -5,5 +5,5 @@ resource "time_rotating" "this" {
 }
 
 resource "time_static" "run_time" {
-  count = var.enabled && var.record_run_time ? 1 : 0
+  count = var.enabled && var.run_time_enabled ? 1 : 0
 }
