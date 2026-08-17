@@ -15,16 +15,15 @@ variable "record_run_time" {
   default     = true
 }
 
-variable "rotation_id_prefix" {
-  description = "Optional prefix prepended to rotation_id, useful for namespacing across environments."
+variable "rotation_id_format" {
+  description = "Format string for rotation_id. Must contain exactly one %s placeholder for the unix timestamp."
   type        = string
-  default     = ""
-}
+  default     = "%s"
 
-variable "rotation_id_suffix" {
-  description = "Optional suffix appended to rotation_id, useful for namespacing across environments."
-  type        = string
-  default     = ""
+  validation {
+    condition     = can(format(var.rotation_id_format, "0"))
+    error_message = "rotation_id_format must be a valid format string containing a %s placeholder."
+  }
 }
 
 variable "enabled" {
